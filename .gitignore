@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.env_dir/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.whl
+
+# Testing, linting & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# IDEs & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated outputs / screenshots / spreadsheets (uncomment if needed)
+# *.png
+# *.xlsx
+# daily_report_*.xlsx
